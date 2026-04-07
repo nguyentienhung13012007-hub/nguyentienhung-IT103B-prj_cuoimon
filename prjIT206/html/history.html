@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/history.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+       <!-- Header -->
+  <header class="header">
+    <div>📒 Tài Chính Cá Nhân K24_Rikkei</div>
+    <div>
+       <select id="userMenu">
+  <option value="profile">Thông tin</option>
+  <option value="logout">Đăng xuất</option>
+</select>
+    </div>
+  </header>
+  <div class="sum">
+    <div class="funtion">
+    <div  class="card"><img src="../assets/Vector (1).png" alt=""> <a href="../html/index.html">Information</a> </div>
+    <div  class="card"><img src="../assets/Vector (2).png" alt=""> <a href="../html/catagory.html" >Category</a> </div>
+    <div id="card" class="card"><img src="../assets/Vector (3).png" alt=""> <a href="../html/history.html" > History</a></div>
+    </div>
+<div class="total">
+    <!-- Banner -->
+  <div class="banner">
+    <h2>🎯 Kiểm soát chi tiêu thông minh</h2>
+    <p>Theo dõi ngân sách và thu chi hằng tháng dễ dàng</p>
+  </div>
+
+  <!-- Main -->
+  <div class="container">
+
+    <h2 class="title">📊 Quản Lý Tài Chính Cá Nhân</h2>
+
+    <!-- Số tiền còn lại -->
+    <div class="card center">
+      <p>Số tiền còn lại</p>
+      <span class="money" id="remainElement"></span>
+    </div>
+
+    <div class="card">
+      <label>📅 Chọn tháng:</label>
+      <input id="month" type="month">
+    </div>
+    <div class="card-add">
+        <input type="number" name="" id="amount" placeholder="Số tiền">
+        <select id="list-catagories">
+  <!-- <option value="">Danh mục chi tiêu </option>
+   <option value="Ăn uống">Ăn uống</option>
+  <option value="Mua sắm">Mua sắm</option>
+  <option value="Giải trí">Giải trí</option>
+  <option value="Xăng xe">Xăng xe</option>
+  <option value="Tiết kiệm">Tiết kiệm</option>
+  <option value="Dự phòng">Dự phòng</option>
+  <option value="Chữa bệnh">Chữa bệnh</option> -->
+</select>
+
+        <input id="description" type="text" placeholder="Ghi chú">
+        <button onclick="addTransaction()" class="btn-blue">Thêm</button>
+    </div>
+    <div class="card">
+
+ <div class="card-history">
+    <p>🧾 Lịch sử giao dịch (theo tháng)</p>
+    <div class="search">
+    <!-- <input id="sort" type="text" placeholder="Sắp xếp theo giá"> -->
+    <select name="" id="sort">
+      <option value="">sắp xếp theo giá</option>
+      <option value="price-asc" id="price-asc">giá tăng dần</option>
+      <option value="price-desc" id="price-desc">giá giảm dần</option>
+    </select>
+    <input type="text" name="" id="search" placeholder="Tìm nội dung">
+    <!-- <button class="btn-blue"><img src="../assets/SVG.png" alt=""></button> -->
+    </div>
+ </div>
+ <div class="list-table">
+    <table class="table">
+<tr>
+    <th>STT</th>
+    <th>Category</th>
+    <th>Budget</th>
+    <th>Note</th>
+    <th>Actions</th>
+</tr>
+<tbody id="tbody">
+
+</tbody>
+    </table>
+ </div>
+<div class="number">
+        <p>←</p>
+        <p>1</p>
+        <p>2</p>
+        <p>3</p>
+        <p>4</p>
+        <p>5</p>
+        <p>6</p>
+        <p>7</p>
+        <p>→</p>
+    </div>
+    </div>
+    
+    </div>
+    <script src="../js/mainHistory.js"></script>
+</body>
+</html>

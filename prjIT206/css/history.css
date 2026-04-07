@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ 
+}
+
+body {
+  background-color: #f5f1f4;
+  font-family: "Roboto", sans-serif;
+}
+
+
+.header {
+  background: #5a4fcf;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 15px 20px;
+  width: 100%;
+}
+#userMenu{
+  background-color: #5A4FCF;
+  color: white;
+  border: none;
+}
+.total{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner {
+  background-color: #4F46E5;
+  text-align: center;
+  color: white;
+  padding: 20px;
+  width: 80vh;
+  margin: 24px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 15px #00000026;
+}
+
+.banner p {
+    size: 14px;
+ color: #FFFFFF;
+  display: inline-block;
+  padding: 5px 10px;
+  margin-top: 8px;
+  border-radius: 5px;
+}
+.sum{
+    display: flex;                 
+}
+
+.funtion {
+  width: 200px;
+  padding: 20px;
+}
+ .funtion a{
+    text-decoration: none;
+ }
+#card{
+    background-color: #4338CA;
+}
+.funtion .card {
+     text-decoration: none;
+    border-color: #4338CA;
+  background-color: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 200px;
+  border: 1px solid #4338CA;
+}
+
+.funtion .card:hover {
+  background: #e9dc2e;
+}
+
+.container {
+  width: 768px;
+  margin: 24px 0px auto;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #4F46E5;
+  font-size: 30px;
+}
+
+
+.card {
+    text-align: center;
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px #0000001A;
+  
+}
+
+.card input {
+  padding: 8px;
+ 
+  border: 1px solid #DEE2E6;
+  border-radius: 6px;
+  
+}
+
+.card center {
+  text-align: center;
+}
+
+.money {
+color: #22C55E;
+font-size: 24px;
+  padding: 5px 10px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+
+button {
+  padding: 10px 15px;
+  border: none;
+
+  border-radius: 5px;
+}
+
+.btn-blue {
+        flex: 1;
+            margin: 0 20px;
+
+  background-color: #3B82F6;
+  color: white;
+}
+.btn-blue:hover {
+  background: #dd57cb;
+}
+.btn{
+    margin: 0 20px;
+    flex: 1;
+    text-align: left;
+    border-radius: 6px;
+    border: 1px solid #EFEFEF;
+    background-color: #EFEFEF;
+}
+.btn:hover{
+    background-color: #3B82F6;
+}
+.card-add{
+    text-align: center;
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px #0000001A;
+  display: flex;
+}
+.card-add input{
+    margin: 0 20px;
+
+    flex: 1;
+    border: 1px solid #DEE2E6;
+    border-radius: 6px;
+    padding: 10px;
+}
+.card-history{
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 24px;
+  /* border-radius: 12px;
+  box-shadow: 0 2px 10px #0000001A;
+   */
+}
+.search{
+    flex: 1;
+    display: flex;
+    gap: 15px;
+}   
+.card-history p{
+    font-size: 18px;
+    font-weight: 400;
+    margin-right: 15px;
+    text-align: center;
+}   
+.card-history select,
+.card-history button{
+    flex: 1;
+    border: 1px solid #DEE2E6;
+    border-radius: 8px;
+   
+}
+#catagoryList{
+  border: 1px solid  #DEE2E6;
+  border-radius: 8px;
+  background-color: #EFEFEF;
+}
+.number{
+    display: flex;
+    gap: 20px;
+    justify-content: end;
+}
+.number p{
+    border: 1px solid #D8DAE5;
+    border-radius: 4px;
+    padding: 5px;
+    gap: 8px;
+}
+.number p:hover{
+    background-color: #3B82F6;
+}
+.list-table {
+    width: 100%;
+}
+
+.table {
+    width: 100%;
+    border: none;
+}
+th{
+    font-weight: 400;
+}

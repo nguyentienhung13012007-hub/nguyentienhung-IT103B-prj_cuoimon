@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Quản lý tài chính</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/index.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div>📒 Tài Chính Cá Nhân K24_Rikkei</div>
+    <div>
+      <select id="userMenu">
+  <option value="profile">Thông tin</option>
+  <option value="logout">Đăng xuất</option>
+</select>
+    </div>
+  </header>
+  <div class="sum">
+    <div class="funtion">
+       <div id="card" class="card"><img src="../assets/Vector (1).png" alt=""> <a href="../html/index.html" >Information</a> </div>
+    <div class="card"><img src="../assets/Vector (2).png" alt=""> <a href="../html/catagory.html" >Category</a> </div>
+    <div class="card"><img src="../assets/Vector (3).png" alt=""> <a href="../html/history.html" > History</a></div>
+    </div>
+<div class="total">
+    <!-- Banner -->
+  <div class="banner">
+    <h2>🎯 Kiểm soát chi tiêu thông minh</h2>
+    <p>Theo dõi ngân sách và thu chi hằng tháng dễ dàng</p>
+  </div>
+
+  <!-- Main -->
+  <div class="container">
+
+    <h2 class="title">📊 Quản Lý Tài Chính Cá Nhân</h2>
+
+    <!-- Số tiền còn lại -->
+    <div class="card center">
+      <p>Số tiền còn lại</p>
+      <span id="remainElement" class="money"></span>
+    </div>
+
+    <!-- Chọn tháng -->
+    <div class="card">
+      <label>📅 Chọn tháng:</label>
+      <input id="month" type="month">
+    </div>
+
+    <!-- Ngân sách tháng -->
+    <div class="card">
+      <label>💰 Ngân sách tháng:</label>
+      <input id="money" type="text" placeholder="VD: 5000000">
+      <!-- <label>💰 Số tiền đã chi:</label>
+      <input id="spent" type="text" placeholder="VD: 5000000"> -->
+
+      <button type="button" class="btn-blue" id="save" onclick="up()">Lưu</button>
+    </div>
+
+     <div class="card-table" id="result">
+      <table class="table">
+
+          <tr>
+            <th>STT</th>
+            <th>Tháng</th>
+            <th>Ngân sách</th>
+            <th>Số tiền đã chi</th>
+            <th>Số tiền còn </th>
+          </tr>
+      
+          <tbody id="tbody">
+
+          </tbody>
+      </table>
+    </div>
+
+    <h2 class="title">Quản Lý Thông tin cá nhân</h2>
+
+  <form class="form-grid">
+<div class="input">
+    <label>Name <span>*</span></label><br>
+    <input type="text" placeholder="Nguyen Van A "><br>
+    </div>
+<div class="input">
+    <label>Email <span>*</span></label><br>
+    <input type="email" placeholder="nguyenvana@gmail.com"><br>
+    </div>
+<div class="input">
+    <label>Phone <span>*</span></label><br>
+    <input type="tel" placeholder="0987654321"><br>
+    </div>
+<div class="input">
+    <label>Gender <span>*</span></label><br>
+    <input type="text" placeholder="Male">
+</div>
+  </form>
+  <div class="card-button">
+    <div class="button">
+<button>Change Information</button>
+</div>
+<div class="button">
+<button>Change Password</button>
+</div>
+  
+</div>
+</div>
+  <script src="../js/index.js"></script>
+</body>
+</html>
